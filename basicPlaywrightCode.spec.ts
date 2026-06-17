@@ -10,7 +10,7 @@ test.describe("Validate the website", () => {
 
 
 
-
+//texContent with take the current value
     test("Validate dropdown functionality using allTextContents", async ({ page }) => {
         //Go to website and validating the screen
         await page.goto("https://testautomationpractice.blogspot.com/");
